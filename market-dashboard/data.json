@@ -1,17 +1,12 @@
 {
-  "updated_utc": "2026-12-04 10:51 UTC",
-  "updated_kst": "2026-12-04 19:51 KST",
+  "updated_utc": "2026-12-04 21:44 UTC",
+  "updated_kst": "2026-12-05 06:44 KST",
   "backwardation": {
     "consecutive_days": 0,
-    "last_date": "2026-12-04",
-    "status": "warn",
-    "is_backwardation": true,
+    "last_date": "2026-12-05",
+    "status": "normal",
+    "is_backwardation": false,
     "history": [
-      {
-        "date": "2026-11-14",
-        "diff": -1.32,
-        "backwardation": false
-      },
       {
         "date": "2026-11-16",
         "diff": -0.03,
@@ -81,28 +76,33 @@
         "date": "2026-12-04",
         "diff": 0.17,
         "backwardation": true
+      },
+      {
+        "date": "2026-12-05",
+        "diff": -0.87,
+        "backwardation": false
       }
     ]
   },
   "indicators": {
     "VIX": {
-      "value": 20.48,
+      "value": 21.67,
       "prev": 18.46,
-      "change": 2.02,
+      "change": 3.21,
       "unit": "",
       "source": "Yahoo"
     },
     "VIX3M": {
-      "value": 20.31,
-      "prev": 20.25,
-      "change": 0.06,
+      "value": 22.54,
+      "prev": 20.31,
+      "change": 2.23,
       "unit": "",
       "source": "Yahoo"
     },
     "VIX_DIFF": {
-      "value": 0.17,
-      "prev": -1.79,
-      "change": 1.96,
+      "value": -0.87,
+      "prev": -1.85,
+      "change": 0.98,
       "unit": "",
       "source": "Yahoo"
     },
@@ -135,22 +135,22 @@
       "source": "Yahoo"
     },
     "DXY": {
-      "value": 105.29,
+      "value": 104.94,
       "prev": 105.04,
-      "change": 0.25,
+      "change": -0.1,
       "unit": "",
       "source": "Yahoo"
     },
     "HY_SPREAD": {
       "value": 3.48,
-      "prev": 3.51,
-      "change": -0.03,
+      "prev": 3.48,
+      "change": 0.0,
       "unit": "%",
       "source": "FRED"
     },
     "IG_SPREAD": {
-      "value": 0.94,
-      "prev": 0.95,
+      "value": 0.93,
+      "prev": 0.94,
       "change": -0.01,
       "unit": "%",
       "source": "FRED"
@@ -163,9 +163,9 @@
       "source": "FRED"
     },
     "SOFR": {
-      "value": 3.99,
-      "prev": 4.02,
-      "change": -0.03,
+      "value": 3.93,
+      "prev": 3.99,
+      "change": -0.06,
       "unit": "%",
       "source": "FRED"
     },
