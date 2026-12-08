@@ -1,11 +1,11 @@
 {
-  "updated_utc": "2026-12-07 17:52 UTC",
-  "updated_kst": "2026-12-08 02:52 KST",
+  "updated_utc": "2026-12-08 07:20 UTC",
+  "updated_kst": "2026-12-08 16:20 KST",
   "backwardation": {
     "consecutive_days": 1,
     "last_date": "2026-12-08",
-    "status": "warn",
-    "is_backwardation": true,
+    "status": "normal",
+    "is_backwardation": false,
     "history": [
       {
         "date": "2026-11-17",
@@ -79,51 +79,51 @@
       },
       {
         "date": "2026-12-08",
-        "diff": 0.06,
-        "backwardation": true
+        "diff": -0.54,
+        "backwardation": false
       }
     ]
   },
   "indicators": {
     "VIX": {
-      "value": 24.54,
+      "value": 23.26,
       "prev": 21.67,
-      "change": 2.87,
+      "change": 1.59,
       "unit": "",
       "source": "Yahoo"
     },
     "VIX3M": {
-      "value": 24.48,
+      "value": 23.8,
       "prev": 22.54,
-      "change": 1.94,
+      "change": 1.26,
       "unit": "",
       "source": "Yahoo"
     },
     "VIX_DIFF": {
-      "value": 0.06,
+      "value": -0.54,
       "prev": -0.87,
-      "change": 0.93,
+      "change": 0.33,
       "unit": "",
       "source": "Yahoo"
     },
     "SKEW": {
-      "value": 152.23,
-      "prev": 155.07,
-      "change": -2.84,
+      "value": 146.93,
+      "prev": 152.23,
+      "change": -5.3,
       "unit": "",
       "source": "Yahoo"
     },
     "OVX": {
-      "value": 41.45,
-      "prev": 41.76,
-      "change": -0.31,
+      "value": 40.92,
+      "prev": 41.45,
+      "change": -0.53,
       "unit": "",
       "source": "Yahoo"
     },
     "GVZ": {
-      "value": 30.26,
-      "prev": 29.18,
-      "change": 1.08,
+      "value": 30.28,
+      "prev": 30.26,
+      "change": 0.02,
       "unit": "",
       "source": "Yahoo"
     },
@@ -135,9 +135,9 @@
       "source": "Yahoo"
     },
     "DXY": {
-      "value": 104.68,
-      "prev": 104.9,
-      "change": -0.22,
+      "value": 104.64,
+      "prev": 104.64,
+      "change": 0.0,
       "unit": "",
       "source": "Yahoo"
     },
