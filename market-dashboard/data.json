@@ -1,17 +1,12 @@
 {
-  "updated_utc": "2026-12-17 12:04 UTC",
-  "updated_kst": "2026-12-17 21:04 KST",
+  "updated_utc": "2026-12-17 18:45 UTC",
+  "updated_kst": "2026-12-18 03:45 KST",
   "backwardation": {
     "consecutive_days": 0,
-    "last_date": "2026-12-17",
+    "last_date": "2026-12-18",
     "status": "normal",
     "is_backwardation": false,
     "history": [
-      {
-        "date": "2026-11-26",
-        "diff": 2.0,
-        "backwardation": true
-      },
       {
         "date": "2026-11-27",
         "diff": 0.51,
@@ -81,28 +76,33 @@
         "date": "2026-12-17",
         "diff": -2.38,
         "backwardation": false
+      },
+      {
+        "date": "2026-12-18",
+        "diff": -1.8,
+        "backwardation": false
       }
     ]
   },
   "indicators": {
     "VIX": {
-      "value": 22.13,
+      "value": 20.47,
       "prev": 23.77,
-      "change": -1.64,
+      "change": -3.3,
       "unit": "",
       "source": "Yahoo"
     },
     "VIX3M": {
-      "value": 24.51,
-      "prev": 25.83,
-      "change": -1.32,
+      "value": 22.27,
+      "prev": 24.51,
+      "change": -2.24,
       "unit": "",
       "source": "Yahoo"
     },
     "VIX_DIFF": {
-      "value": -2.38,
-      "prev": -2.06,
-      "change": -0.32,
+      "value": -1.8,
+      "prev": -0.74,
+      "change": -1.06,
       "unit": "",
       "source": "Yahoo"
     },
@@ -114,16 +114,16 @@
       "source": "Yahoo"
     },
     "OVX": {
-      "value": 38.91,
-      "prev": 40.45,
-      "change": -1.54,
+      "value": 39.8,
+      "prev": 38.91,
+      "change": 0.89,
       "unit": "",
       "source": "Yahoo"
     },
     "GVZ": {
-      "value": 29.34,
-      "prev": 29.15,
-      "change": 0.19,
+      "value": 27.45,
+      "prev": 29.34,
+      "change": -1.89,
       "unit": "",
       "source": "Yahoo"
     },
@@ -135,23 +135,23 @@
       "source": "Yahoo"
     },
     "DXY": {
-      "value": 106.27,
+      "value": 106.15,
       "prev": 106.62,
-      "change": -0.35,
+      "change": -0.47,
       "unit": "",
       "source": "Yahoo"
     },
     "HY_SPREAD": {
-      "value": 3.91,
-      "prev": 3.85,
-      "change": 0.06,
+      "value": 3.89,
+      "prev": 3.91,
+      "change": -0.02,
       "unit": "%",
       "source": "FRED"
     },
     "IG_SPREAD": {
       "value": 1.03,
-      "prev": 1.01,
-      "change": 0.02,
+      "prev": 1.03,
+      "change": 0.0,
       "unit": "%",
       "source": "FRED"
     },
@@ -163,9 +163,9 @@
       "source": "FRED"
     },
     "SOFR": {
-      "value": 4.2,
-      "prev": 4.14,
-      "change": 0.06,
+      "value": 4.18,
+      "prev": 4.2,
+      "change": -0.02,
       "unit": "%",
       "source": "FRED"
     },
