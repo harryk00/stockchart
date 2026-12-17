@@ -1,6 +1,6 @@
 {
-  "updated_utc": "2026-12-17 01:58 UTC",
-  "updated_kst": "2026-12-17 10:58 KST",
+  "updated_utc": "2026-12-17 12:04 UTC",
+  "updated_kst": "2026-12-17 21:04 KST",
   "backwardation": {
     "consecutive_days": 0,
     "last_date": "2026-12-17",
@@ -79,16 +79,16 @@
       },
       {
         "date": "2026-12-17",
-        "diff": -0.74,
+        "diff": -2.38,
         "backwardation": false
       }
     ]
   },
   "indicators": {
     "VIX": {
-      "value": 23.77,
-      "prev": 25.4,
-      "change": -1.63,
+      "value": 22.13,
+      "prev": 23.77,
+      "change": -1.64,
       "unit": "",
       "source": "Yahoo"
     },
@@ -100,9 +100,9 @@
       "source": "Yahoo"
     },
     "VIX_DIFF": {
-      "value": -0.74,
-      "prev": -0.43,
-      "change": -0.31,
+      "value": -2.38,
+      "prev": -2.06,
+      "change": -0.32,
       "unit": "",
       "source": "Yahoo"
     },
@@ -135,9 +135,9 @@
       "source": "Yahoo"
     },
     "DXY": {
-      "value": 106.5,
-      "prev": 105.72,
-      "change": 0.78,
+      "value": 106.27,
+      "prev": 106.62,
+      "change": -0.35,
       "unit": "",
       "source": "Yahoo"
     },
