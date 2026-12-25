@@ -1,6 +1,6 @@
 {
-  "updated_utc": "2026-12-24 19:43 UTC",
-  "updated_kst": "2026-12-25 04:43 KST",
+  "updated_utc": "2026-12-25 01:58 UTC",
+  "updated_kst": "2026-12-25 10:58 KST",
   "backwardation": {
     "consecutive_days": 0,
     "last_date": "2026-12-25",
@@ -170,9 +170,9 @@
       "source": "FRED"
     },
     "T10Y2Y": {
-      "value": 0.17,
+      "value": 0.19,
       "prev": 0.17,
-      "change": 0.0,
+      "change": 0.02,
       "unit": "%",
       "source": "FRED"
     },
