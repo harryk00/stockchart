@@ -1,6 +1,6 @@
 {
-  "updated_utc": "2026-12-28 15:05 UTC",
-  "updated_kst": "2026-12-29 00:05 KST",
+  "updated_utc": "2026-12-29 04:04 UTC",
+  "updated_kst": "2026-12-29 13:04 KST",
   "backwardation": {
     "consecutive_days": 0,
     "last_date": "2026-12-29",
@@ -79,51 +79,51 @@
       },
       {
         "date": "2026-12-29",
-        "diff": -2.48,
+        "diff": -2.82,
         "backwardation": false
       }
     ]
   },
   "indicators": {
     "VIX": {
-      "value": 16.8,
+      "value": 15.43,
       "prev": 14.82,
-      "change": 1.98,
+      "change": 0.61,
       "unit": "",
       "source": "Yahoo"
     },
     "VIX3M": {
-      "value": 19.28,
+      "value": 18.25,
       "prev": 18.71,
-      "change": 0.57,
+      "change": -0.46,
       "unit": "",
       "source": "Yahoo"
     },
     "VIX_DIFF": {
-      "value": -2.48,
+      "value": -2.82,
       "prev": -3.89,
-      "change": 1.41,
+      "change": 1.07,
       "unit": "",
       "source": "Yahoo"
     },
     "SKEW": {
-      "value": 152.37,
-      "prev": 154.8,
-      "change": -2.43,
+      "value": 153.73,
+      "prev": 152.37,
+      "change": 1.36,
       "unit": "",
       "source": "Yahoo"
     },
     "OVX": {
-      "value": 38.03,
+      "value": 37.47,
       "prev": 36.79,
-      "change": 1.24,
+      "change": 0.68,
       "unit": "",
       "source": "Yahoo"
     },
     "GVZ": {
-      "value": 26.25,
+      "value": 26.65,
       "prev": 25.59,
-      "change": 0.66,
+      "change": 1.06,
       "unit": "",
       "source": "Yahoo"
     },
@@ -135,23 +135,23 @@
       "source": "Yahoo"
     },
     "DXY": {
-      "value": 106.42,
+      "value": 106.46,
       "prev": 106.06,
-      "change": 0.36,
+      "change": 0.4,
       "unit": "",
       "source": "Yahoo"
     },
     "HY_SPREAD": {
-      "value": 3.55,
-      "prev": 3.58,
-      "change": -0.03,
+      "value": 3.53,
+      "prev": 3.55,
+      "change": -0.02,
       "unit": "%",
       "source": "FRED"
     },
     "IG_SPREAD": {
       "value": 0.96,
-      "prev": 0.97,
-      "change": -0.01,
+      "prev": 0.96,
+      "change": 0.0,
       "unit": "%",
       "source": "FRED"
     },
@@ -171,8 +171,8 @@
     },
     "T10Y2Y": {
       "value": 0.19,
-      "prev": 0.17,
-      "change": 0.02,
+      "prev": 0.19,
+      "change": 0.0,
       "unit": "%",
       "source": "FRED"
     },
