@@ -1,6 +1,6 @@
 {
-  "updated_utc": "2026-12-31 02:01 UTC",
-  "updated_kst": "2026-12-31 11:01 KST",
+  "updated_utc": "2026-12-31 13:39 UTC",
+  "updated_kst": "2026-12-31 22:39 KST",
   "backwardation": {
     "consecutive_days": 0,
     "last_date": "2026-12-31",
@@ -79,16 +79,16 @@
       },
       {
         "date": "2026-12-31",
-        "diff": -2.3,
+        "diff": -1.15,
         "backwardation": false
       }
     ]
   },
   "indicators": {
     "VIX": {
-      "value": 16.82,
-      "prev": 15.55,
-      "change": 1.27,
+      "value": 17.97,
+      "prev": 16.82,
+      "change": 1.15,
       "unit": "",
       "source": "Yahoo"
     },
@@ -100,9 +100,9 @@
       "source": "Yahoo"
     },
     "VIX_DIFF": {
-      "value": -2.3,
-      "prev": -2.9,
-      "change": 0.6,
+      "value": -1.15,
+      "prev": -1.63,
+      "change": 0.48,
       "unit": "",
       "source": "Yahoo"
     },
@@ -135,9 +135,9 @@
       "source": "Yahoo"
     },
     "DXY": {
-      "value": 106.99,
-      "prev": 106.81,
-      "change": 0.18,
+      "value": 107.15,
+      "prev": 107.0,
+      "change": 0.15,
       "unit": "",
       "source": "Yahoo"
     },
@@ -163,8 +163,8 @@
       "source": "FRED"
     },
     "SOFR": {
-      "value": 4.21,
-      "prev": 4.22,
+      "value": 4.2,
+      "prev": 4.21,
       "change": -0.01,
       "unit": "%",
       "source": "FRED"
