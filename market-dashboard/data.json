@@ -1,6 +1,6 @@
 {
-  "updated_utc": "2027-01-01 02:18 UTC",
-  "updated_kst": "2027-01-01 11:18 KST",
+  "updated_utc": "2027-01-01 14:09 UTC",
+  "updated_kst": "2027-01-01 23:09 KST",
   "backwardation": {
     "consecutive_days": 0,
     "last_date": "2027-01-01",
@@ -135,9 +135,9 @@
       "source": "Yahoo"
     },
     "DXY": {
-      "value": 107.45,
+      "value": 107.44,
       "prev": 107.0,
-      "change": 0.45,
+      "change": 0.44,
       "unit": "",
       "source": "Yahoo"
     },
