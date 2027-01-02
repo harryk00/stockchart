@@ -1,17 +1,12 @@
 {
-  "updated_utc": "2027-01-01 14:09 UTC",
-  "updated_kst": "2027-01-01 23:09 KST",
+  "updated_utc": "2027-01-02 02:19 UTC",
+  "updated_kst": "2027-01-02 11:19 KST",
   "backwardation": {
     "consecutive_days": 0,
-    "last_date": "2027-01-01",
+    "last_date": "2027-01-02",
     "status": "normal",
     "is_backwardation": false,
     "history": [
-      {
-        "date": "2026-12-15",
-        "diff": -0.45,
-        "backwardation": false
-      },
       {
         "date": "2026-12-16",
         "diff": -0.43,
@@ -79,6 +74,11 @@
       },
       {
         "date": "2027-01-01",
+        "diff": -2.11,
+        "backwardation": false
+      },
+      {
+        "date": "2027-01-02",
         "diff": -2.11,
         "backwardation": false
       }
